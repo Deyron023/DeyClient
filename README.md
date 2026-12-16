@@ -1,489 +1,138 @@
-DeyClient 1.0.31
+[![DeyClient pour Minecraft 1.21.1, aperçu du menu Baritone](Apercu.png)](Interface.png)
 
-DeyClient est un client utilitaire pour Minecraft 1.21.1 / NeoForge, conçu pour centraliser Baritone, des automatisations, des outils de combat et des fonctions de rendu dans une interface compacte.
+# DeyClient
 
-L'objectif est de rendre les tâches répétitives beaucoup plus simples à configurer et à contrôler, sans avoir à mémoriser toutes les commandes Baritone.
+**Pilotez Baritone dans Minecraft sans mémoriser les commandes.** Choisissez les blocs à miner, fixez une quantité ou indiquez une destination depuis le menu du jeu.
 
-BARITONE
+**[Télécharger DeyClient pour Minecraft 1.21.1](https://github.com/Deyron023/DeyClient/releases/download/v1.0.31/DeyClient-1.0.31-mc1.21.1.jar)** · [Notes de version et empreinte SHA-256](https://github.com/Deyron023/DeyClient/releases/tag/v1.0.31)
 
-DeyClient fournit une interface graphique permettant de contrôler Baritone sans avoir à taper manuellement les commandes.
+Mod JAR 1.0.31 · Minecraft 1.21.1 · NeoForge · Java 21 · Baritone 1.11.2 pour NeoForge
 
-⛏️ Mine
+**En multijoueur**, certains serveurs interdisent les automatisations, les aides au combat ou les fonctions d’affichage de DeyClient. Vérifiez le règlement de votre serveur et utilisez uniquement les fonctions autorisées.
 
-Sélection des blocs à miner automatiquement.
+## Ouvrir le menu en jeu
 
-Sélection de blocs
-Plusieurs blocs sélectionnables
-Quantité configurable
-0 = minage infini
-Contrôle directement transmis à Baritone
+1. Vérifiez que votre profil Minecraft 1.21.1 utilise NeoForge et Java 21.
+2. Placez `DeyClient-1.0.31-mc1.21.1.jar` et le JAR de Baritone 1.11.2 pour NeoForge dans le dossier `mods` de ce profil. Le chemin par défaut est `.minecraft/mods/`.
+3. Lancez une partie en solo et appuyez sur **Maj droite** pour ouvrir le menu de DeyClient.
 
-📍 Goto
+[![Menu Baritone de DeyClient avec le choix des blocs, la quantité et les coordonnées de destination](Interface.png)](Interface.png)
 
-Déplacement automatique vers des coordonnées :
+Pour un premier essai, sélectionnez **Choisir blocs**, précisez une petite quantité puis cliquez sur **Mine**. Utilisez **Pause** pour suspendre la tâche, **Resume** pour la reprendre et **Stop** pour l’arrêter.
 
-X
-Y
-Z
+**STOP ALL** arrête Baritone, les tâches du Job Manager et les autres actions et automatisations en cours pilotées par DeyClient.
 
-Baritone calcule ensuite automatiquement le chemin.
+## Fonctions du mod
 
-👤 Follow Player
+<details>
+<summary><strong>Baritone · Miner, se déplacer, construire et récolter</strong></summary>
 
-Permet de suivre automatiquement un joueur.
+| Menu | Utilisation |
+| --- | --- |
+| Mine | Sélectionnez un ou plusieurs types de blocs à miner et la quantité voulue. La valeur `0` lance le minage sans limite de quantité. |
+| Goto | Saisissez les coordonnées X, Y et Z. Baritone calcule le chemin et déplace votre personnage. |
+| Follow Player | Choisissez un joueur connecté dans la liste pour le suivre sans saisir son pseudo. |
+| Build | Lancez les fonctions de construction de Baritone depuis le menu. |
+| AutoWood V2 | Sélectionnez les essences de bois et la quantité à récolter. La valeur `0` permet une récolte sans limite de quantité. |
+| Farm V2 | Définissez un rayon autour de votre position ou d’un point enregistré. Baritone rejoint la ferme et replante les cultures, y compris les verrues du Nether. Utilisez **Start** et **Stop** pour contrôler la tâche. |
 
-Détection des joueurs actuellement connectés
-Sélection directement dans DeyClient
-Aucun pseudo à saisir manuellement
+**Locate** recherche des structures avec la commande Minecraft `/locate`. Si cette commande est indisponible ou que vous n’y avez pas accès, le mod peut explorer le monde avec Baritone, examiner les chunks chargés et se diriger vers une structure probable. Cette détection peut produire de faux positifs.
 
-🏗️ Build
+Les structures recherchées comprennent les villages, les forts, les anciennes cités, les chambres des épreuves, les vestiges de bastion, les forteresses du Nether, les villes de l’End, les monuments sous-marins, les manoirs, les avant-postes de pillards, les pyramides du désert, les mines abandonnées et les épaves.
 
-Interface simplifiée pour lancer les fonctions de construction Baritone.
+</details>
 
-🌍 Locate
+<details>
+<summary><strong>Waypoints et Job Manager · Revenir à un coffre et reprendre une tâche</strong></summary>
 
-Recherche de structures Minecraft.
+Dans **Waypoints**, enregistrez votre position actuelle et donnez-lui un nom. Vous pouvez rejoindre ce point avec Baritone, en faire une destination de secours pour AutoEscape, le prendre comme centre de votre ferme ou l’utiliser dans le Job Manager. Les points sont conservés dans la configuration et vous pouvez les supprimer.
 
-DeyClient tente d'abord la commande vanilla /locate.
+Le **Job Manager** gère trois tâches en boucle, **WOOD** pour le bois, **MINE** pour le minage et **FARM** pour les cultures.
 
-Si celle-ci est indisponible ou si le joueur n'a pas les permissions nécessaires, DeyClient peut automatiquement :
+Avec **AutoDeposit**, vous pouvez enregistrer un coffre ou un autre conteneur. Quand l’inventaire est plein, Baritone interrompt le travail. DeyClient rejoint le point de retour, ouvre le conteneur, dépose les ressources puis reprend la tâche. Pour **FARM**, vous pouvez utiliser deux points distincts, l’un au champ et l’autre près du coffre.
 
-Explorer avec Baritone → scanner les chunks chargés → détecter des signatures de structures → se déplacer vers la structure détectée.
+Certains objets restent dans l’inventaire, notamment les outils, armures, totems, torches, aliments, boucliers, arcs, arbalètes, élytres, cannes à pêche, cisailles et briquets.
 
-Structures reconnaissables notamment :
+| Mode de déplacement | Effet sur les blocs |
+| --- | --- |
+| NORMAL | Baritone peut casser et poser des blocs. |
+| SAFE | Baritone peut poser des blocs et évite d’en casser. |
+| CLEAN | Baritone ne casse ni ne pose de blocs pendant le trajet. |
 
-Villages
-Strongholds
-Ancient Cities
-Trial Chambers
-Bastions
-Nether Fortresses
-End Cities
-Ocean Monuments
-Woodland Mansions
-Pillager Outposts
-Desert Pyramids
-Mineshafts
-Shipwrecks
+</details>
 
-La détection sans /locate est heuristique et peut donc occasionnellement produire des faux positifs.
+<details>
+<summary><strong>Automation · Gérer les outils, les ressources et les tâches répétitives</strong></summary>
 
-🌳 AutoWood V2
+| Module | Fonction |
+| --- | --- |
+| AutoFish | Automatise la pêche. |
+| AutoEat | Mange quand c’est nécessaire en laissant le clic droit disponible autant que possible. |
+| AutoTool | Sélectionne l’outil adapté. |
+| ToolSaver | Évite d’user davantage les outils très endommagés. |
+| AutoTorch V2 | Pose des torches selon le seuil de luminosité et le délai choisis. |
+| AutoMine | Mine le bloc situé devant votre personnage. |
+| AutoBridge | Aide à construire des ponts. |
+| AutoRefill | Complète les piles d’objets depuis l’inventaire selon un seuil réglable. |
+| AutoReconnect | Rétablit la connexion après un délai réglable. |
+| Anti-AFK | Effectue à intervalles réglables une petite rotation ou une animation de la main, sans déplacement permanent. Consultez les règles du serveur sur l’inactivité. |
 
-Récolte automatique du bois.
+</details>
 
-Sélection des types de bois
-Quantité configurable
-0 = récolte infinie
+<details>
+<summary><strong>Safety · Protéger votre personnage et entretenir son équipement</strong></summary>
 
-🌾 Farm V2
+- **AutoEscape** se déclenche sous le seuil de vie choisi. Le mode **FLEE** tente de vous éloigner d’une menace proche. Le mode **WAYPOINT** interrompt la tâche de Baritone et rejoint le point de secours enregistré.
+- **AutoTotem** équipe un totem d’immortalité lorsque la main secondaire est vide. Il préserve ce que vous y tenez déjà, y compris un bouclier ou de la nourriture.
+- **AutoMending** détecte les orbes d’expérience à proximité et recherche les objets endommagés dotés de l’enchantement Raccommodage dans la barre d’accès rapide. Il sélectionne temporairement celui qui a le plus besoin de réparations, puis rétablit l’emplacement précédent.
 
-Système de farming configurable basé sur Baritone.
+</details>
 
-Rayon de farm configurable
-Centre sur la position actuelle
-Centre sur un waypoint DeyClient
-Replantation automatique des cultures
-Replantation du Nether Wart
-Déplacement automatique vers la ferme
-Start / Stop
-⏯️ Contrôle Baritone
+<details>
+<summary><strong>Render · Personnaliser les informations à l’écran</strong></summary>
 
-Commandes rapides :
+| Module | Affichage |
+| --- | --- |
+| HUD | Coordonnées XYZ, direction, images par seconde et modules actifs. |
+| FullBright | Visibilité accrue dans les zones sombres. |
+| ESP V2 | Entités filtrées par catégorie (joueurs, ennemis, alliés) et par distance. |
+| ESP Info HUD | Créatures identiques regroupées par type, nombre et distance. Chaque joueur apparaît séparément avec son pseudo, sa distance et sa vie. |
+| Container ESP | Conteneurs dans les chunks chargés, avec distance réglable. |
+| X-Ray | Blocs visibles à travers le terrain. |
+| Cave Finder | Repérage des cavités et des zones souterraines. |
+| Arrow Trajectory | Estimation de la trajectoire des flèches dans le jeu. |
 
-Pause
-Resume
-Stop
-⚙️ AUTOMATION
+</details>
 
-🎣 AutoFish
+<details>
+<summary><strong>Combat · Aides au combat dans Minecraft</strong></summary>
 
-Automatise la pêche.
+Les filtres distinguent les joueurs, les créatures hostiles et les alliés. **KillAura** automatise les attaques selon ces filtres. **Aimbot** et **Bow Aimbot** assistent la visée au corps à corps et à l’arc, avec une estimation de la trajectoire pour l’arc. **AutoBlock** automatise l’usage du bouclier.
 
-🍗 AutoEat
+</details>
 
-Mange automatiquement lorsque nécessaire tout en évitant de bloquer l'utilisation normale du clic droit.
+<details>
+<summary><strong>Interface · Choisir un profil et personnaliser les raccourcis</strong></summary>
 
-🛠️ AutoTool
+Le menu **ClickGUI** s’ouvre avec **Maj droite**. Sa fenêtre sombre aux accents bleus et violets se déplace librement. Le jeu reste visible sans flou derrière le menu. Le HUD fonctionne indépendamment.
 
-Sélection automatique de l'outil approprié.
+- **Profiles** propose cinq configurations, **MINING**, **EXPLORE**, **COMBAT**, **SAFE** et **CUSTOM**.
+- **Keybinds** permet d’attribuer des touches aux fonctions des catégories Baritone, Automation, Combat et Render. Plusieurs modules peuvent partager une touche. Sélectionnez une fonction puis **UNBIND** pour retirer son raccourci.
+- DeyClient conserve les modules actifs, leurs paramètres, les raccourcis, les points de passage, les profils, la position de la fenêtre et le dernier menu utilisé. Les réglages de Job Manager, Farm et Render sont aussi enregistrés.
 
-🛡️ ToolSaver
+</details>
 
-Évite d'user inutilement les outils fortement endommagés.
+## État du projet
 
-🔥 AutoTorch V2
+La version 1.0.31 s’installe manuellement. Un installateur Windows pour DeyClient et la version correspondante de Baritone est en développement.
 
-Pose automatiquement des torches lorsque la luminosité devient trop faible.
+<details>
+<summary><strong>Évolutions envisagées</strong></summary>
 
-Paramètres :
+- Prendre en charge plusieurs versions de Minecraft, détecter les versions installées et gérer les mises à jour.
+- Améliorer le Job Manager, Farm V2, la détection de structures sans la commande `/locate` et l’affichage ESP.
+- Ajouter des modules d’automatisation et des options de personnalisation de l’interface.
 
-Niveau de lumière
-Délai entre les poses
+</details>
 
-⛏️ AutoMine
-
-Automatisation du minage du bloc situé devant le joueur.
-
-🌉 AutoBridge
-
-Aide à la construction automatique de ponts.
-
-🔄 AutoReconnect
-
-Reconnecte automatiquement le joueur après une déconnexion.
-
-Délai configurable
-
-📦 AutoRefill
-
-Recharge automatiquement les stacks utilisés depuis l'inventaire.
-
-Seuil de déclenchement configurable
-
-💤 Anti-AFK
-
-Évite les déconnexions AFK avec des actions légères et périodiques.
-
-Intervalle configurable
-Petite rotation
-Animation de main
-Pas de déplacement forcé permanent
-
-❤️ SAFETY
-
-🏃 AutoEscape
-
-Système de fuite automatique lorsque la vie descend sous un seuil défini.
-
-Deux modes :
-
-FLEE
-
-Détecte la menace proche et tente de s'en éloigner.
-
-WAYPOINT
-
-Interrompt l'action Baritone actuelle puis rejoint automatiquement un waypoint de sécurité.
-
-Le seuil de vie est configurable.
-
-🗿 AutoTotem
-
-Équipe automatiquement un Totem of Undying lorsque l'offhand est vide.
-
-DeyClient ne remplace volontairement pas :
-
-Bouclier
-Nourriture
-Objet déjà tenu en offhand
-
-✨ AutoMending
-
-Aide à réparer automatiquement l'équipement possédant Mending.
-
-DeyClient :
-
-détecte les orbes d'XP proches ;
-recherche les objets Mending endommagés dans la hotbar ;
-privilégie l'objet ayant le plus besoin d'être réparé ;
-sélectionne temporairement cet objet ;
-restaure ensuite le slot précédent.
-
-👁️ RENDER
-
-☀️ FullBright
-
-Augmente fortement la visibilité dans les zones sombres.
-
-📊 HUD
-
-Affiche différentes informations directement à l'écran :
-
-Coordonnées XYZ
-Direction
-FPS
-Modules actifs
-
-👁️ ESP V2
-
-Affichage des entités avec filtres :
-
-Joueurs
-Ennemis
-Alliés
-
-Distance configurable.
-
-📋 ESP Info HUD
-
-Liste compacte des entités détectées.
-
-Les mobs identiques sont automatiquement regroupés :
-
-Zombie ×5 • 12m
-Skeleton ×2 • 18m
-
-Les joueurs restent affichés individuellement avec :
-
-Pseudo
-Distance
-Vie
-
-📦 Container ESP
-
-Détection des conteneurs dans les chunks chargés.
-
-Distance configurable.
-
-💎 X-Ray
-
-Mode de visualisation destiné à faciliter la recherche de blocs à travers le terrain.
-
-🕳️ Cave Finder
-
-Aide à identifier les zones souterraines et cavités.
-
-🏹 Arrow Trajectory
-
-Affiche une estimation de la trajectoire des flèches.
-
-⚔️ COMBAT
-
-⚔️ KillAura
-
-Attaque automatiquement les cibles correspondant aux filtres sélectionnés.
-
-🎯 Aimbot
-
-Assistance à la visée pour le combat rapproché.
-
-🏹 Bow Aimbot
-
-Assistance à la visée avec arc utilisant une estimation balistique de la trajectoire.
-
-🛡️ AutoBlock
-
-Automatisation de l'utilisation du bouclier.
-
-Filtres de cible
-
-Les modules Combat peuvent distinguer :
-
-Joueurs
-Mobs hostiles
-Alliés
-
-📍 WAYPOINTS
-
-DeyClient possède son propre système de waypoints.
-
-Il permet de :
-
-Sauvegarder la position actuelle
-Nommer un waypoint
-Rejoindre automatiquement un waypoint avec Baritone
-Utiliser un waypoint comme destination AutoEscape
-Utiliser un waypoint comme centre de Farm
-Utiliser un waypoint dans Job Manager
-Supprimer un waypoint
-
-Les waypoints sont sauvegardés dans la configuration DeyClient.
-
-🤖 JOB MANAGER
-
-L'un des systèmes d'automatisation avancés de DeyClient.
-
-Il permet de créer des boucles de travail autonomes.
-
-Jobs disponibles
-WOOD
-MINE
-FARM
-
-Exemple :
-
-MINER
-↓
-Inventaire plein
-↓
-Retour waypoint
-↓
-Coffre
-↓
-Dépôt automatique
-↓
-Retour au travail
-↓
-MINER
-
-Le cycle peut fonctionner en boucle.
-
-📦 AutoDeposit
-
-DeyClient peut enregistrer un coffre/conteneur comme destination.
-
-Lorsque l'inventaire est plein :
-
-Baritone s'arrête.
-DeyClient rejoint le waypoint de retour.
-Il rejoint le conteneur enregistré.
-Il ouvre le conteneur.
-Les ressources sont déposées.
-Le job reprend automatiquement.
-
-Certains objets utiles sont protégés du dépôt automatique, notamment :
-
-Outils
-Armures
-Totems
-Torches
-Nourriture
-Bouclier
-Arc
-Arbalète
-Elytra
-Canne à pêche
-Cisailles
-Briquet
-🚶 Modes de déplacement
-NORMAL
-
-Baritone peut casser et poser des blocs.
-
-SAFE
-
-Baritone peut poser des blocs mais évite d'en casser.
-
-CLEAN
-
-Pas de casse ni de pose pendant le déplacement.
-
-🌾 JOB FARM
-
-Le Job Manager peut également gérer une ferme.
-
-Deux waypoints différents peuvent être définis :
-
-CHAMP
-↓
-Farm automatique
-↓
-Inventaire plein
-↓
-RETOUR / COFFRE
-↓
-Dépôt
-↓
-Retour au CHAMP
-↓
-Farm
-🎛️ PROFILES
-
-Plusieurs profils permettent de modifier rapidement la configuration du client :
-
-⛏️ MINING
-🌍 EXPLORE
-⚔️ COMBAT
-🛡️ SAFE
-CUSTOM
-⌨️ KEYBINDS
-
-Les principales fonctions de DeyClient peuvent recevoir une touche personnalisée.
-
-Catégories :
-
-Baritone
-Automation
-Combat
-Render
-
-Un système UNBIND permet de sélectionner une fonction puis de supprimer son raccourci.
-
-Plusieurs modules peuvent également partager la même touche.
-
-🚨 STOP ALL
-
-Un bouton d'urgence permet d'arrêter rapidement :
-
-Baritone
-Jobs
-Automatisations actives
-Actions contrôlées par DeyClient
-
-💾 CONFIGURATION
-
-DeyClient possède une configuration persistante.
-
-Sont notamment sauvegardés :
-
-Modules activés
-Paramètres
-Keybinds
-Waypoints
-Profils
-Position de la fenêtre
-Dernier menu utilisé
-Paramètres Job Manager
-Paramètres Farm
-Paramètres Render
-
-🖥️ INTERFACE
-
-Interface ClickGUI compacte conçue spécialement pour DeyClient.
-
-Thème sombre
-Accents bleu/violet
-Interface déplaçable
-Position sauvegardée
-Pas de blur Minecraft derrière l'interface
-Navigation par catégories
-Interface compacte
-HUD indépendant
-
-Ouverture du menu :
-
-Right Shift
-
-📥 Installation
-
-L'installation manuelle nécessite actuellement :
-
-Minecraft 1.21.1
-NeoForge
-Java 21
-Baritone 1.11.2 NeoForge
-Le JAR DeyClient
-
-Placez les mods dans :
-
-.minecraft/mods/
-
-Un DeyClient Installer est également en développement afin d'automatiser l'installation de DeyClient et de la version correspondante de Baritone.
-
-🚧 Roadmap
-
-Le projet est toujours en développement.
-
-Parmi les objectifs :
-
-Support de plusieurs versions Minecraft
-Installer Windows autonome
-Détection automatique des versions installées
-Gestion des mises à jour
-Amélioration du Job Manager
-Amélioration de Farm V2
-Amélioration du système Locate sans permissions
-Nouveaux modules d'automatisation
-Amélioration de l'ESP
-Interface encore plus configurable
-
-⚠️ Disclaimer
-
-DeyClient est un projet indépendant et n'est pas affilié à Mojang, Microsoft, NeoForge ou Baritone.
-
-Certaines fonctionnalités peuvent être interdites par les règles de certains serveurs Minecraft. Il appartient à l'utilisateur de respecter les règles du serveur sur lequel il joue.
-
-💜 By Deyron
-
-DeyClient — automate the boring stuff.
+DeyClient est un projet indépendant de Deyron, sans affiliation avec Mojang, Microsoft, NeoForge ou Baritone.
