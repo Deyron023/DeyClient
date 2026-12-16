@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1182" height="780" viewBox="0 0 1182 780" role="img" aria-labelledby="titre desc">
+  <title id="titre">La collecte en boucle</title>
+  <desc id="desc">Avec Job Manager et AutoDeposit, le personnage revient à un point enregistré quand son inventaire est plein, dépose sa collecte dans un coffre puis reprend sa tâche.</desc>
+  <defs>
+    <radialGradient id="nebula" cx="77%" cy="28%" r="74%">
+      <stop stop-color="#322757"/>
+      <stop offset="1" stop-color="#101225"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M1 1h2v2H1z" fill="#c7c1fa" fill-opacity=".12"/>
+    </pattern>
+    <path id="star" d="M-3 -11H3V-3H11V3H3V11H-3V3H-11V-3H-3Z"/>
+    <g id="brick">
+      <path fill="#967bee" d="m0 0 28 14v31L0 31Z"/>
+      <path fill="#564599" d="m28 14 28-14v31L28 45Z"/>
+      <path fill="#cfafff" d="M0 0l28-14L56 0 28 14Z"/>
+    </g>
+    <g id="island" stroke-linejoin="round">
+      <path fill="#342e56" d="M-126 0V60L0 123 126 60V0Z"/>
+      <path fill="#51456e" d="M-126 0V60L0 123V63Z"/>
+      <path fill="#483960" d="M-126 48l32 16v12l-32-16zm63 20 32 16v24l-32-16z"/>
+      <path fill="#4a3e6e" d="M31 80l32-16v28L31 108zm64-32 31-16v14L95 62z"/>
+      <path fill="#216b72" d="M-126 0 0 63 126 0V20L0 83-126 20Z"/>
+      <path fill="#38a491" d="M-126 0 0 63V83L-126 20Z"/>
+      <path fill="#6ed4b7" d="m-126 0 126-63L126 0 0 63Z"/>
+      <path fill="#47b79b" d="m-63 0 63-31 63 31L0 31Zm-31 16 31-16 31 16-31 16Zm94 16 31-16 32 16-32 16Z"/>
+      <path fill="#a5efc4" d="m-63-31 31-16 31 16-31 16Zm126 31 31-16 32 16-32 16Z"/>
+      <path fill="#288469" d="M-84-4v-10h8v8h6v-17h8V0l-11 5ZM71 12V-5h7v10h6V-9h7V8l-10 5Z"/>
+    </g>
+    <g id="leaves">
+      <path fill="#3ba58e" d="M-57 0v48l57 28V28Z"/>
+      <path fill="#1e6b70" d="M57 0v48L0 76V28Z"/>
+      <path fill="#78e0ab" d="M-57 0 0-28 57 0 0 28Z"/>
+      <path fill="#62cda3" d="m-42 9 22 11v16l-22-11ZM-56 33l20 10v15l-20-10Z"/>
+      <path fill="#278373" d="M10 33 32 22v18L10 51Z"/>
+    </g>
+    <g id="forward">
+      <path d="M-38 0h64" fill="none" stroke="#adabff" stroke-width="8" stroke-dasharray="11 10"/>
+      <path d="M13-17 42 0 13 17Z" fill="#c6a9ff"/>
+    </g>
+  </defs>
+  <path fill="url(#nebula)" d="M0 0H1182V780H0z"/>
+  <path fill="url(#grid)" d="M0 0H1182V780H0z"/>
+  <g fill="#bba0ff">
+    <use xlink:href="#star" transform="translate(1041 94) scale(.8)"/>
+    <use xlink:href="#star" transform="translate(1090 64) scale(.45)"/>
+    <use xlink:href="#star" transform="translate(978 63) scale(.36)"/>
+    <use xlink:href="#star" transform="translate(1125 169) scale(.6)"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f3f4ff">
+    <g fill="#cc9bff">
+      <path d="M65 47h13v13H65zm17 0h13v13H82zM65 64h13v13H65z"/>
+      <path d="M82 64h13v13H82z" fill="#7cb6ff"/>
+      <text x="114" y="71" font-size="24" letter-spacing="3.3" font-weight="700">DEYCLIENT · JEU EN SOLO</text>
+    </g>
+    <text x="60" y="152" font-size="59" font-weight="700" letter-spacing="-1.7">La collecte en boucle</text>
+    <text x="64" y="204" font-size="31" fill="#c8cce4">Job Manager et AutoDeposit en action</text>
+    <g fill="#82c7ff">
+      <use xlink:href="#star" transform="translate(316 271) scale(.8)"/>
+      <use xlink:href="#star" transform="translate(700 326) scale(.5)"/>
+      <use xlink:href="#star" transform="translate(1031 277) scale(.9)"/>
+    </g>
+    <use xlink:href="#forward" x="398" y="389"/>
+    <use xlink:href="#forward" x="784" y="389"/>
+    <!-- Collecte -->
+    <g transform="translate(205 410)">
+      <use xlink:href="#island"/>
+      <path fill="#9c664b" d="M-15-84v90l22 10v-90Z"/>
+      <path fill="#704a43" d="M7-74v90L28 6v-90Z"/>
+      <use xlink:href="#leaves" transform="translate(7 -132) scale(1.11 .87)"/>
+      <use xlink:href="#leaves" transform="translate(7 -163) scale(.69 .72)"/>
+      <use xlink:href="#brick" transform="translate(29 -4) scale(.66)"/>
+      <use xlink:href="#brick" transform="translate(-60 0) scale(.75)"/>
+    </g>
+    <!-- Point de retour -->
+    <g transform="translate(591 410)">
+      <use xlink:href="#island"/>
+      <path fill="#263859" d="m-50 0 50-25 50 25-50 25Z"/>
+      <path fill="#a28dfc" d="m-25 0 25-12 25 12L0 12Z"/>
+      <path fill="#9475ff" d="M-49-90a54 54 0 1 1 98 0L0-17Z"/>
+      <path fill="#daaaff" d="M-55-98a54 54 0 1 1 98 0L-6-25Z"/>
+      <circle cx="-6" cy="-119" r="23" fill="#3d3278"/>
+      <circle cx="-6" cy="-119" r="11" fill="#c0deff"/>
+    </g>
+    <!-- Coffre -->
+    <g transform="translate(977 410)">
+      <use xlink:href="#island"/>
+      <g stroke="#3b2a49" stroke-width="6" stroke-linejoin="round">
+        <path fill="#d47a40" d="M-69-81 17-38V39L-69-4Z"/>
+        <path fill="#914233" d="M17-38 75-67V10L17 39Z"/>
+        <path fill="#ffcc72" d="m-69-81 58-29 86 43-58 29Z"/>
+        <path fill="#ffa959" d="M-69-81 17-38V-9L-69-52Z"/>
+        <path fill="#cb6742" d="M17-38 75-67V-38L17-9Z"/>
+        <path fill="#fff0b4" d="m-39-52 21 10v26l-21-10Z" stroke-width="4"/>
+      </g>
+      <path fill="#ffed99" d="m-59-38 13 6v24l-13-6ZM-8-12l13 6v24l-13-6Z"/>
+      <use xlink:href="#brick" transform="translate(-21 -155) scale(.67)"/>
+    </g>
+    <g text-anchor="middle" font-size="34" font-weight="700">
+      <text x="205" y="593">Inventaire plein</text>
+      <text x="591" y="593">Point de retour</text>
+      <text x="977" y="593">Dépôt au coffre</text>
+    </g>
+    <g fill="none" stroke="#82bdec" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M977 630v29q0 26-26 26H794M388 685H231q-26 0-26-26v-27m-13 13 13-13 13 13"/>
+    </g>
+    <text x="591" y="696" text-anchor="middle" font-size="34" font-weight="700" fill="#a4d5ff">Reprise de la tâche</text>
+  </g>
+</svg>

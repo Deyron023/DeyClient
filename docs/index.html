@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0e1c">
+  <meta name="referrer" content="no-referrer">
+  <title>DeyClient pour Minecraft 1.21.1 · Pilotez Baritone en jeu</title>
+  <meta name="description" content="Téléchargez DeyClient pour Minecraft 1.21.1 avec NeoForge et Java 21. Pilotez Baritone depuis le jeu et automatisez vos récoltes en solo.">
+  <link rel="canonical" href="https://deyron023.github.io/DeyClient/">
+  <meta property="og:url" content="https://deyron023.github.io/DeyClient/">
+  <meta property="og:title" content="DeyClient pour Minecraft 1.21.1 · Pilotez Baritone en jeu">
+  <meta property="og:description" content="Téléchargez DeyClient pour Minecraft 1.21.1 avec NeoForge et Java 21. Pilotez Baritone depuis le jeu et automatisez vos récoltes en solo.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://deyron023.github.io/DeyClient/Apercu.png">
+  <meta property="og:image:alt" content="Aperçu de DeyClient">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="logo.svg">
+  <link rel="preload" href="nunito.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="haut">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M6 18 18 6M6.5 6H18v11.5"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v9a2 2 0 0 1-2 2h-4v-8H9v8H5a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-10-2v15q6-1 10 1 4-2 10-1V4c-4 0-7 0-10 2v14"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7 10.5h7m-3.5-3.5v7"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.22c-3.24.71-3.93-1.37-3.93-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.78 1.21 1.78 1.21 1.04 1.78 2.73 1.27 3.4.98.11-.75.42-1.27.76-1.56-2.59-.29-5.31-1.29-5.31-5.74 0-1.27.45-2.31 1.2-3.12-.12-.29-.52-1.47.11-3.08 0 0 .99-.31 3.21 1.2a11 11 0 0 1 5.84 0c2.22-1.51 3.2-1.2 3.2-1.2.64 1.61.24 2.79.12 3.08.75.81 1.2 1.85 1.2 3.12 0 4.46-2.73 5.44-5.33 5.73.42.36.79 1.07.79 2.16v3.22c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5z M3 7l9 5 9-5 M12 12v10 M7.5 4.5l9 5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0a3 3 0 1 1 6 0"/></symbol>
+    <symbol id="i-path" viewBox="0 0 24 24"><path d="M6 17a2.5 2.5 0 1 1-.01 0 M18 2a2.5 2.5 0 1 1-.01 0 M6 17v-2a3 3 0 0 1 3-3h6a3 3 0 0 0 3-3V7 M3 5h6M6 2v6 M17 18h5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M12 22v-8Q3 14 3 6Q12 6 12 14Q12 3 22 3Q22 13 12 14 M6 21H18"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M2 7V5a1 1 0 0 1 1-1h6l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7Zm1 3h18"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path d="M10 15h4 M9 18h6 M10 21h4 M9 15v-1a6 6 0 1 1 6 0v1 M12 3v2M4 3l2 2m12 0 2-2"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12Q12 27 2 12ZM15.5 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0"/></symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM6 9h.01M10 9h.01M14 9h.01M18 9h.01M6 12h.01M10 12h.01M14 12h.01M18 12h.01M8 15h8"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path d="M20.5 8.5a6.4 6.4 0 0 1-8 6l-6.1 6.1a2.1 2.1 0 0 1-3-3l6.1-6.1a6.4 6.4 0 0 1 8-8l-4.1 4.1 3 3 4.1-4.1z"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 6h18v14H3z M2 3h20v4H2zM9 10h6"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M3 6l1.5 1.5L8 4M3 12l1.5 1.5L8 10M3 18l1.5 1.5L8 16M11 6h10M11 12h10M11 18h10"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#haut" aria-label="DeyClient, accueil"><img width="40" height="40" src="logo.svg" alt=""><span>Dey<b>Client</b></span></a>
+      <nav id="nav" aria-label="Navigation principale">
+        <a href="#fonctions">Modules</a>
+        <a href="#installation">Guide</a>
+        <a href="#verification">Vérification</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="github" href="https://github.com/Deyron023/DeyClient" aria-label="DeyClient sur GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span><svg aria-hidden="true"><use href="#i-external"/></svg></a>
+      <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav" hidden><svg aria-hidden="true"><use href="#i-menu"/></svg><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+  </header>
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titre">
+      <div class="wrap hero-in">
+        <div class="intro">
+          <div class="platform"><svg aria-hidden="true"><use href="#i-cube"/></svg>Minecraft 1.21.1<span></span>Version 1.0.31</div>
+          <h1 id="titre">Baritone<br>à portée<br><em>de clic.</em></h1>
+          <p>Choisissez les blocs à miner, rejoignez un point de passage ou gérez une récolte depuis le menu de Minecraft, sans saisir de commande.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://github.com/Deyron023/DeyClient/releases/download/v1.0.31/DeyClient-1.0.31-mc1.21.1.jar" aria-describedby="requis"><svg aria-hidden="true"><use href="#i-download"/></svg>Télécharger DeyClient</a>
+            <a class="btn secondary" href="#installation">Installation</a>
+          </div>
+          <div class="fine" id="requis">NeoForge <span>·</span> Java 21 <span>·</span> Baritone 1.11.2 pour NeoForge</div>
+          <div class="fine file-info">JAR · 1,65 Mo <span>·</span> <a href="#verification">Vérifier le fichier<svg aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </div>
+        <figure id="apercu" aria-label="Galerie de DeyClient">
+          <div class="aurora" aria-hidden="true">
+            <svg viewBox="0 0 1120 780" preserveAspectRatio="none" fill="none">
+              <defs>
+                <linearGradient id="lilas" x2="95%" y2="22%">
+                  <stop stop-color="#b5a2ff" stop-opacity="0"/><stop offset=".4" stop-color="#b9a2ff"/><stop offset="1" stop-color="#866bf0" stop-opacity=".08"/>
+                </linearGradient>
+                <linearGradient id="corail">
+                  <stop stop-color="#c69aff" stop-opacity="0"/><stop offset=".64" stop-color="#7c9eff"/><stop offset="1" stop-color="#ed7289" stop-opacity=".15"/>
+                </linearGradient>
+                <path id="glint" fill="currentColor" d="M0-12C1-3 3-1 11 0 3 1 1 3 0 12-1 3-3 1-11 0-3-1-1-3 0-12"/>
+              </defs>
+              <g id="waves" stroke-width="1"></g>
+              <g color="#cfbaff"><use href="#glint" transform="translate(203 125) scale(.88)"/><use href="#glint" transform="translate(236 109) scale(.37)"/><use href="#glint" transform="translate(899 86) scale(.55)"/></g>
+              <g color="#beddff"><use href="#glint" transform="translate(976 531) scale(1.05)"/><use href="#glint" transform="translate(996 561) scale(.46)"/><use href="#glint" transform="translate(160 568) scale(.54)"/></g>
+            </svg>
+          </div>
+          <a id="zoom" class="screen" href="Interface.png" aria-label="Agrandir la capture de DeyClient">
+            <img id="shot" src="Interface.png" width="1182" height="780" fetchpriority="high" alt="Menu de DeyClient avec le choix des blocs, des quantités et des destinations.">
+          </a>
+          <figcaption>
+            <div class="views" aria-label="Choisir la vue">
+              <a href="Interface.png" data-view data-alt="Menu de DeyClient avec le choix des blocs, des quantités et des destinations." aria-current="true"><svg aria-hidden="true"><use href="#i-home"/></svg>Interface</a>
+              <a href="Trajet.svg" data-view data-alt="Exemple de collecte avec retour au coffre et reprise de la tâche."><svg aria-hidden="true"><use href="#i-path"/></svg>Trajet</a>
+              <a href="Guide.svg" data-view data-alt="Installation de DeyClient et ouverture du menu avec Maj droite."><svg aria-hidden="true"><use href="#i-book"/></svg>Installation</a>
+            </div>
+            <a id="expand" href="Interface.png" title="Agrandir" aria-label="Agrandir la vue"><svg aria-hidden="true"><use href="#i-expand"/></svg></a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap catalog" id="fonctions" aria-labelledby="tit-apps">
+      <h2 id="tit-apps">Les modules de DeyClient</h2>
+      <p class="lead">Explorez douze fonctions du mod. Filtrez par usage ou recherchez une action, comme « miner » ou « coffre ».</p>
+      <div id="filters" hidden>
+        <div class="families" role="group" aria-label="Famille de modules">
+          <button data-filter="all" aria-pressed="true">Tous</button>
+          <button data-filter="jeu" aria-pressed="false">En jeu</button>
+          <button data-filter="auto" aria-pressed="false">Automatisation</button>
+          <button data-filter="interface" aria-pressed="false">Interface</button>
+        </div>
+        <label class="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="query" type="search" aria-label="Rechercher un module ou une action" placeholder="Module ou action"></label>
+      </div>
+      <p class="sr" id="count" role="status"></p>
+      <ul class="apps" role="list">
+        <li data-family="jeu" style="--ink:#c69aff"><article class="app">
+          <span class="monogram"><svg aria-hidden="true"><use href="#i-cube"/></svg></span>
+          <div><h3>Mine</h3><p>Sélectionnez un ou plusieurs types de blocs, puis indiquez la quantité à miner.</p></div>
+        </article></li>
+        <li data-family="jeu" style="--ink:#84bcff"><article class="app">
+          <span class="monogram"><svg aria-hidden="true"><use href="#i-path"/></svg></span>
+          <div><h3>Goto</h3><p>Indiquez les coordonnées X, Y et Z. Baritone calcule le trajet et vous mène à destination.</p></div>
+        </article></li>
+        <li data-family="jeu" style="--ink:#85debc"><article class="app">
+          <span class="monogram"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
+          <div><h3>Waypoints</h3><p>Donnez un nom à votre position pour y revenir ou en faire le centre de votre ferme.</p></div>
+        </article></li>
+        <li data-family="jeu" style="--ink:#ffa6bd"><article class="app">
+          <span class="monogram"><svg aria-hidden="true"><use href="#i-leaf"/></svg></span>
+          <div><h3>Farm V2</h3><p>Définissez un rayon autour de votre position. Baritone rejoint la ferme et replante les cultures.</p></div>
+        </article></li>
+        <li data-family="auto" style="--ink:#ebc078"><article class="app">
+          <span class="monogram"><svg aria-hidden="true"><use href="#i-list"/></svg></span>
+          <div><h3>Job Manager</h3><p>Choisissez une tâche à répéter en boucle pour couper du bois, miner ou cultiver un champ.</p></div>
+        </article></li>
+        <li data-family="auto" style="--ink:#afa3ff"><article class="app">
+          <span class="monogram"><svg aria-hidden="true"><use href="#i-box"/></svg></span>
+          <div><h3>AutoDeposit</h3><p>Quand votre inventaire est plein, DeyClient dépose les ressources au coffre et reprend la tâche.</p></div>
+        </article></li>
+        <li data-family="auto" style="--ink:#c69aff"><article class="app">
+          <span class="monogram"><svg aria-hidden="true"><use href="#i-gear"/></svg></span>
+          <div><h3>AutoTorch V2</h3><p>Réglez le seuil de luminosité et le délai entre deux poses automatiques de torches.</p></div>
+        </article></li>
+        <li data-family="auto" style="--ink:#84bcff"><article class="app">
+          <span class="monogram"><svg aria-hidden="true"><use href="#i-tool"/></svg></span>
+          <div><h3>ToolSaver</h3><p>Pendant vos travaux, DeyClient limite l’usure des outils déjà très endommagés.</p></div>
+        </article></li>
+        <li data-family="interface" style="--ink:#85debc"><article class="app">
+          <span class="monogram"><svg aria-hidden="true"><use href="#i-home"/></svg></span>
+          <div><h3>ClickGUI</h3><p>Ouvrez le menu avec Maj droite et déplacez la fenêtre en gardant le jeu visible en arrière-plan.</p></div>
+        </article></li>
+        <li data-family="interface" style="--ink:#ffa6bd"><article class="app">
+          <span class="monogram"><svg aria-hidden="true"><use href="#i-eye"/></svg></span>
+          <div><h3>HUD</h3><p>Gardez à l’écran vos coordonnées, votre direction, le nombre d’images par seconde et les modules actifs.</p></div>
+        </article></li>
+        <li data-family="interface" style="--ink:#ebc078"><article class="app">
+          <span class="monogram"><svg aria-hidden="true"><use href="#i-folder"/></svg></span>
+          <div><h3>Profiles</h3><p>Passez du profil de minage au profil d’exploration ou choisissez votre configuration personnalisée.</p></div>
+        </article></li>
+        <li data-family="interface" style="--ink:#afa3ff"><article class="app">
+          <span class="monogram"><svg aria-hidden="true"><use href="#i-keyboard"/></svg></span>
+          <div><h3>Keybinds</h3><p>Attribuez une même touche à plusieurs modules ou retirez un raccourci avec UNBIND.</p></div>
+        </article></li>
+      </ul>
+      <p id="empty" hidden>Aucun module ne correspond. <button id="clear">Tout afficher</button></p>
+      <div class="pack">
+        <div><svg aria-hidden="true"><use href="#i-book"/></svg><div><h3>Vous jouez sur un serveur ?</h3><p>Vérifiez le règlement avant de jouer en multijoueur. Certaines automatisations et aides de jeu peuvent être interdites.</p></div></div>
+        <a class="btn secondary" href="https://github.com/Deyron023/DeyClient#fonctions-du-mod">Tous les modules<svg aria-hidden="true"><use href="#i-external"/></svg></a>
+      </div>
+    </section>
+    <section id="installation" aria-labelledby="guide-title">
+      <div class="wrap steps">
+        <div class="setup">
+          <a id="setup" href="Guide.svg" aria-label="Agrandir le guide">
+            <img src="Guide.svg" loading="lazy" alt="Installation de DeyClient et ouverture du menu avec Maj droite." width="1182" height="780">
+            <span><svg aria-hidden="true"><use href="#i-expand"/></svg></span>
+          </a>
+        </div>
+        <div class="guide">
+          <h2 id="guide-title">Installation et premier essai</h2>
+          <ol>
+            <li><h3>Vérifiez votre profil Minecraft</h3><p>Choisissez un profil <strong>Minecraft 1.21.1</strong> qui utilise <strong>NeoForge</strong> et <strong>Java 21</strong>.</p></li>
+            <li><h3>Ajoutez les deux mods</h3><p>Placez <code>DeyClient-1.0.31-mc1.21.1.jar</code> et le JAR de <strong>Baritone 1.11.2 pour NeoForge</strong> dans le dossier <code>mods</code> de ce profil. Le chemin par défaut est <code>.minecraft/mods/</code>.</p></li>
+            <li><h3>Ouvrez le menu en solo</h3><p>Lancez une partie en solo et appuyez sur <kbd>Maj droite</kbd>. Pour un premier essai, cliquez sur <strong>Choisir blocs</strong>, choisissez un bloc, indiquez une petite quantité puis cliquez sur <strong>Mine</strong>.</p></li>
+          </ol>
+          <div class="resources">
+            <a href="https://github.com/Deyron023/DeyClient/releases/download/v1.0.31/DeyClient-1.0.31-mc1.21.1.jar"><svg aria-hidden="true"><use href="#i-download"/></svg>Télécharger DeyClient</a>
+            <a href="https://github.com/Deyron023/DeyClient/releases/tag/v1.0.31"><svg aria-hidden="true"><use href="#i-book"/></svg>Notes de version</a>
+          </div>
+          <p class="disclaimer">Le mod s’installe manuellement. Testez-le d’abord en solo. Utilisez <strong>STOP ALL</strong> pour arrêter toutes les tâches pilotées par DeyClient.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions fréquentes</h2>
+      <div>
+        <details id="verification">
+          <summary>Comment vérifier le fichier téléchargé ?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Retrouvez <code>DeyClient-1.0.31-mc1.21.1.jar</code> sur la <a href="https://github.com/Deyron023/DeyClient/releases/tag/v1.0.31">fiche de la version 1.0.31</a>. Sous Windows, ouvrez PowerShell dans le dossier du fichier puis lancez cette commande.</p>
+          <pre><code>Get-FileHash .\DeyClient-1.0.31-mc1.21.1.jar -Algorithm SHA256</code></pre>
+          <p>Comparez les 64 caractères de la valeur <strong>Hash</strong> à l’empreinte SHA-256 publiée pour ce fichier, sans tenir compte des majuscules.</p>
+          <pre><code id="digest">98B111666AAC59D920558009D939DDC264540C3A394BBDF9EC7162DA3A677B51</code></pre>
+          <button class="copy" id="copy" hidden>Copier l’empreinte</button><span id="feedback" role="status"></span>
+          <p>Si les valeurs diffèrent, n’ouvrez pas le fichier. Une empreinte identique permet de contrôler le fichier téléchargé sans garantir l’identité de son éditeur.</p>
+        </details>
+        <details id="question-1"><summary>Quelles versions sont compatibles ?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>DeyClient 1.0.31 est prévu pour <strong>Minecraft 1.21.1</strong> avec NeoForge, Java 21 et Baritone 1.11.2 pour NeoForge. La prise en charge d’autres versions de Minecraft est envisagée.</p></details>
+        <details id="question-2"><summary>Existe-t-il un installateur Windows ?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>La version 1.0.31 s’installe manuellement. Placez les JAR de DeyClient et de Baritone dans le dossier <code>mods</code> du profil Minecraft. Un installateur Windows est en développement.</p></details>
+        <details id="question-3"><summary>Puis-je jouer sur un serveur ?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Consultez d’abord le règlement du serveur. Certains serveurs interdisent les automatisations, les aides au combat ou certaines fonctions d’affichage. Utilisez uniquement les fonctions autorisées.</p></details>
+        <details id="question-4"><summary>Comment arrêter une tâche ?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Dans Baritone, utilisez <strong>Pause</strong> pour suspendre la tâche, <strong>Resume</strong> pour la reprendre et <strong>Stop</strong> pour y mettre fin. <strong>STOP ALL</strong> arrête aussi les tâches du Job Manager et toutes les autres actions pilotées par DeyClient.</p></details>
+        <details id="question-5"><summary>Quels réglages sont mémorisés ?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><p>DeyClient conserve les modules actifs, leurs paramètres, vos raccourcis, vos points de passage et vos profils. Il mémorise aussi la position de la fenêtre, le dernier menu utilisé et les réglages de Job Manager, Farm et Render.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#haut" aria-label="DeyClient, accueil"><img width="40" height="40" src="logo.svg" alt=""><span>Dey<b>Client</b></span></a>
+      <div class="links">
+        <a href="https://github.com/Deyron023/DeyClient/releases/tag/v1.0.31">Version 1.0.31</a>
+        <a href="https://github.com/Deyron023/DeyClient">GitHub<svg aria-hidden="true"><use href="#i-external"/></svg></a>
+        <a href="#haut">Haut de page<svg aria-hidden="true"><use href="#i-up"/></svg></a>
+      </div>
+      <p>DeyClient est un projet indépendant de Deyron, sans affiliation avec Mojang, Microsoft, NeoForge ou Baritone.</p>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-labelledby="caption">
+    <div class="toolbar">
+      <button id="prev" aria-label="Vue précédente"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+      <strong id="caption" aria-live="polite"></strong>
+      <button id="next" aria-label="Vue suivante"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+      <button id="size" aria-label="Zoomer" title="Zoomer" aria-pressed="false"><svg aria-hidden="true"><use href="#i-zoom"/></svg></button>
+      <button id="close" aria-label="Fermer" autofocus><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="canvas" tabindex="0" role="region" aria-label="Image agrandie"><img id="full" alt=""></div>
+  </dialog>
+</body>
+</html>

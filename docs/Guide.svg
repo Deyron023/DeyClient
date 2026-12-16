@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1182" height="780" viewBox="0 0 1182 780" role="img" aria-labelledby="titre desc">
+  <title id="titre">Installer DeyClient</title>
+  <desc id="desc">Vérifiez Minecraft 1.21.1, NeoForge et Java 21. Ajoutez les JAR de DeyClient et Baritone 1.11.2 pour NeoForge au dossier mods de votre profil. Lancez une partie solo puis ouvrez le menu avec Maj droite.</desc>
+  <defs>
+    <radialGradient id="nebula" cx="77%" cy="28%" r="74%">
+      <stop stop-color="#322757"/>
+      <stop offset="1" stop-color="#101225"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M1 1h2v2H1z" fill="#c7c1fa" fill-opacity=".12"/>
+    </pattern>
+    <path id="star" d="M-3 -11H3V-3H11V3H3V11H-3V3H-11V-3H-3Z"/>
+    <g id="brick">
+      <path fill="#967bee" d="m0 0 28 14v31L0 31Z"/>
+      <path fill="#564599" d="m28 14 28-14v31L28 45Z"/>
+      <path fill="#cfafff" d="M0 0l28-14L56 0 28 14Z"/>
+    </g>
+    <g id="jar">
+      <path d="M0 0h46l24 24v68H0Z" fill="#dbd0ff" stroke="#291d4f" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M46 0v24h24" stroke="#291d4f" stroke-width="4" fill="#9082f1"/>
+      <path d="M15 42h40M15 57h31" fill="none" stroke="#6255b0" stroke-width="6"/>
+    </g>
+    <linearGradient id="tray" x2="0" y2="100%">
+      <stop stop-color="#93cdff"/><stop offset="1" stop-color="#7976df"/>
+    </linearGradient>
+    <linearGradient id="cap" x2="0" y2="100%">
+      <stop stop-color="#5a4785"/><stop offset="1" stop-color="#392f62"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#nebula)" d="M0 0H1182V780H0z"/>
+  <path fill="url(#grid)" d="M0 0H1182V780H0z"/>
+  <g fill="#bba0ff">
+    <use xlink:href="#star" transform="translate(1041 94) scale(.8)"/>
+    <use xlink:href="#star" transform="translate(1090 64) scale(.45)"/>
+    <use xlink:href="#star" transform="translate(978 63) scale(.36)"/>
+    <use xlink:href="#star" transform="translate(1125 169) scale(.6)"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f3f4ff">
+    <g fill="#cc9bff">
+      <path d="M65 47h13v13H65zm17 0h13v13H82zM65 64h13v13H65z"/>
+      <path d="M82 64h13v13H82z" fill="#7cb6ff"/>
+      <text x="114" y="71" font-size="24" letter-spacing="3.3" font-weight="700">DEYCLIENT · PREMIERS PAS</text>
+    </g>
+    <text x="60" y="152" font-size="59" font-weight="700" letter-spacing="-1.7">Installer DeyClient</text>
+    <g stroke="#52456d" stroke-width="2">
+      <path d="M65 199H1117M65 369H1117M65 559H1117"/>
+    </g>
+    <g fill="#cc9bff" font-weight="700" font-size="37">
+      <text x="66" y="270">01</text>
+      <text x="66" y="435">02</text>
+      <text x="66" y="639">03</text>
+    </g>
+    <g font-size="40" font-weight="700" letter-spacing="-.5">
+      <text x="153" y="271">Vérifiez votre profil</text>
+      <text x="153" y="436">Ajoutez les deux JAR</text>
+      <text x="153" y="640">Lancez une partie solo</text>
+    </g>
+    <g font-size="31" fill="#ccd0ef">
+      <text x="153" y="320">Minecraft 1.21.1 · NeoForge · Java 21</text>
+      <text x="153" y="484">Placez DeyClient et Baritone 1.11.2 pour</text>
+      <text x="153" y="523">NeoForge dans le dossier <tspan fill="#a4d5ff" font-weight="700">mods</tspan> du profil.</text>
+      <text x="153" y="689">Appuyez sur <tspan fill="#dabaff" font-weight="700">Maj droite</tspan> pour ouvrir le menu.</text>
+    </g>
+    <g transform="translate(872 266) scale(1.7)">
+      <use xlink:href="#brick"/>
+      <path d="M0 0 28-14 56 0 28 14Z" fill="#a0d4ff"/>
+      <path d="M0 0 28 14v8L0 8Z" fill="#70aceb"/>
+      <path d="M28 14 56 0v8L28 22Z" fill="#5181cc"/>
+      <path d="M8 18 18 23v10L8 28Z" fill="#af99fc"/>
+      <circle cx="54" cy="27" r="13" fill="#8de5c8" stroke="#251f49" stroke-width="2"/>
+      <path d="m48 27 4 4 8-9" fill="none" stroke="#164459" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(855 422)">
+      <path d="M0 16V4q0-9 9-9h41l13 13h78q9 0 9 9v74H0Z" fill="#6a5ca8"/>
+      <use xlink:href="#jar" transform="translate(16 -26) rotate(-6) scale(.93)"/>
+      <use xlink:href="#jar" transform="translate(84 -27) rotate(5) scale(.93)"/>
+      <path d="M-5 38q-1-8 9-8h143q10 0 9 8l-6 55q-1 8-9 8H10q-8 0-9-8Z" fill="url(#tray)" stroke="#b1ccff" stroke-width="2"/>
+      <text x="75" y="78" text-anchor="middle" fill="#161f49" font-weight="700" font-size="33">mods</text>
+    </g>
+    <g transform="translate(797 601)">
+      <rect x="0" y="10" width="264" height="90" rx="20" fill="#694d99" stroke="#9e7ad1" stroke-width="3"/>
+      <rect width="264" height="88" rx="20" fill="url(#cap)" stroke="#cb9dff" stroke-width="3"/>
+      <path d="m25 44 19-20 19 20H52v18H36V44Z" fill="none" stroke="#e1c4ff" stroke-width="3.5" stroke-linejoin="round"/>
+      <text x="81" y="56" font-size="32" fill="#faf6ff" font-weight="700">Maj droite</text>
+    </g>
+  </g>
+</svg>
