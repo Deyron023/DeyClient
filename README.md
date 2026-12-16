@@ -1,10 +1,10 @@
-[![DeyClient pour Minecraft 1.21.1, aperçu du menu Baritone](Apercu.png)](Interface.png)
+[![DeyClient pour Minecraft 1.21.1, aperçu du menu Baritone](Apercu.png)](https://deyron023.github.io/DeyClient/)
 
 # DeyClient
 
 **Pilotez Baritone dans Minecraft sans mémoriser les commandes.** Choisissez les blocs à miner, fixez une quantité ou indiquez une destination depuis le menu du jeu.
 
-**[Télécharger DeyClient pour Minecraft 1.21.1](https://github.com/Deyron023/DeyClient/releases/download/v1.0.31/DeyClient-1.0.31-mc1.21.1.jar)** · [Notes de version et empreinte SHA-256](https://github.com/Deyron023/DeyClient/releases/tag/v1.0.31)
+**[Télécharger DeyClient pour Minecraft 1.21.1](https://github.com/Deyron023/DeyClient/releases/download/v1.0.31/DeyClient-1.0.31-mc1.21.1.jar)** · [Site et guide](https://deyron023.github.io/DeyClient/) · [Notes de version et empreinte SHA-256](https://github.com/Deyron023/DeyClient/releases/tag/v1.0.31)
 
 Mod JAR 1.0.31 · Minecraft 1.21.1 · NeoForge · Java 21 · Baritone 1.11.2 pour NeoForge
 
